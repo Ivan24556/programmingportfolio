@@ -1,6 +1,6 @@
 # OOP Group Project 
 
-![TicTacToe]([https://github.com/Ivan24556/programmingportfolio/blob/main/images/CalculaotorGitHUb.png?raw=true](https://github.com/Ivan24556/programmingportfolio/blob/main/images/Runninggame.png))
+![TicTacToe]((https://github.com/Ivan24556/programmingportfolio/blob/main/images/Runninggame.png)raw=true)
 
 [Link to Source Code](https://github.com/Ivan24556/programmingportfolio/blob/main/src/Calculator/Calculator.pde)
 
