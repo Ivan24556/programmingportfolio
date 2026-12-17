@@ -2,7 +2,7 @@
 
 ![TicTacToe](https://github.com/Ivan24556/programmingportfolio/blob/main/images/Runninggame.png)
 
-[Link to Source Code](https://github.com/Ivan24556/programmingportfolio/blob/main/src/Calculator/Calculator.pde)
+[Link to Source Code](https://github.com/Ivan24556/GroupieProject-TicTacToe.git)
 
 ## Overview
 Me and my group bulit a runnable TicTacToe inspired game
