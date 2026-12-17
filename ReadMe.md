@@ -1,6 +1,6 @@
-# OOP Calculator for Programming 1
+# OOP Group Project 
 
-![Calculator](https://github.com/Ivan24556/programmingportfolio/blob/main/images/CalculaotorGitHUb.png?raw=true)
+![TicTacToe](https://github.com/Ivan24556/programmingportfolio/blob/main/images/CalculaotorGitHUb.png?raw=true)
 
 [Link to Source Code](https://github.com/Ivan24556/programmingportfolio/blob/main/src/Calculator/Calculator.pde)
 
